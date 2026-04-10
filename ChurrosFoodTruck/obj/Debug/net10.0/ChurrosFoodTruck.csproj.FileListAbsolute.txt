@@ -1,0 +1,14 @@
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\bin\Debug\net10.0\ChurrosFoodTruck.exe
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\bin\Debug\net10.0\ChurrosFoodTruck.deps.json
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\bin\Debug\net10.0\ChurrosFoodTruck.runtimeconfig.json
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\bin\Debug\net10.0\ChurrosFoodTruck.dll
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\bin\Debug\net10.0\ChurrosFoodTruck.pdb
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\obj\Debug\net10.0\ChurrosFoodTruck.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\obj\Debug\net10.0\ChurrosFoodTruck.AssemblyInfoInputs.cache
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\obj\Debug\net10.0\ChurrosFoodTruck.AssemblyInfo.cs
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\obj\Debug\net10.0\ChurrosFoodTruck.csproj.CoreCompileInputs.cache
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\obj\Debug\net10.0\ChurrosFoodTruck.dll
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\obj\Debug\net10.0\refint\ChurrosFoodTruck.dll
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\obj\Debug\net10.0\ChurrosFoodTruck.pdb
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\obj\Debug\net10.0\ChurrosFoodTruck.genruntimeconfig.cache
+C:\Users\WELCOME\Desktop\20094348\ChurrosFoodTruck\obj\Debug\net10.0\ref\ChurrosFoodTruck.dll

@@ -1,0 +1,14 @@
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\bin\Debug\net10.0\PeriodicTableApp.exe
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\bin\Debug\net10.0\PeriodicTableApp.deps.json
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\bin\Debug\net10.0\PeriodicTableApp.runtimeconfig.json
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\bin\Debug\net10.0\PeriodicTableApp.dll
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\bin\Debug\net10.0\PeriodicTableApp.pdb
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\obj\Debug\net10.0\PeriodicTableApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\obj\Debug\net10.0\PeriodicTableApp.AssemblyInfoInputs.cache
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\obj\Debug\net10.0\PeriodicTableApp.AssemblyInfo.cs
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\obj\Debug\net10.0\PeriodicTableApp.csproj.CoreCompileInputs.cache
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\obj\Debug\net10.0\PeriodicTableApp.dll
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\obj\Debug\net10.0\refint\PeriodicTableApp.dll
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\obj\Debug\net10.0\PeriodicTableApp.pdb
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\obj\Debug\net10.0\PeriodicTableApp.genruntimeconfig.cache
+C:\Users\WELCOME\Desktop\CA-1\ChurrosFoodTruck\PeriodicTableApp\obj\Debug\net10.0\ref\PeriodicTableApp.dll
